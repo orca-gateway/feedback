@@ -1,0 +1,34 @@
+name: Bug
+description: Something does not work as the docs say.
+labels: [bug]
+body:
+  - type: textarea
+    id: report
+    attributes:
+      label: The report
+      description: >-
+        Run `orca doctor --report` in your project's folder and drop the JSON file here. Read it first: it holds your
+        versions, the shape of your project and the last errors, and no value of your environment.
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: What you did
+      description: The steps, the page or the action, and the dialect.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what happened
+      description: Paste the error with its code (`ORCA-…`) if there was one.
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: This issue is public
+      options:
+        - label: It holds no licence key, token or user's data.
+          required: true

@@ -1,0 +1,21 @@
+name: Feature
+description: Something Orca should do.
+labels: [feature]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you are trying to build
+      description: The screen or the flow, and what stops you today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+  - type: dropdown
+    id: platforms
+    attributes:
+      label: Platforms
+      multiple: true
+      options: [iOS, Android, Flutter, React Native, Server]

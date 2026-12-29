@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://docs.orcagateway.com
+    about: Guides, the API references and a page for every error code.
